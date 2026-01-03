@@ -192,6 +192,12 @@ Ensure PDF/DOCX files are not corrupted. Large files may require additional proc
 - Data is only sent to Groq and AssemblyAI APIs
 - Temporary files are cleaned up after processing
 
+## Blog Post
+
+For a detailed walkthrough of the architecture and implementation, see the accompanying blog post:
+
+[GPT-OSS Safeguard as Policy-Executable Safety and the Cabinet Briefing Risk Scanner](https://www.mohammedalshehri.blog/post/gpt-oss-safeguard-as-policy-executable-safety-and-the-cabinet-briefing-risk-scanner-built-on-top-of)
+
 ## License
 
 This project is provided as-is for demonstration and government use.
