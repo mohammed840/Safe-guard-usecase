@@ -1,5 +1,7 @@
 # Cabinet Briefing Risk Scanner
 
+![GPT-OSS Safeguard](gpt-oss.png)
+
 A Python application for assessing policy compliance and risk in cabinet-level briefing materials using AI-driven analysis. The system accepts text from three input modes (typed, uploaded documents, or recorded audio) and performs policy-based risk scanning using Groq's GPT-OSS Safeguard model.
 
 ## Table of Contents
